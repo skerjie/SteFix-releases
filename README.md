@@ -22,7 +22,7 @@ open it and drag StephFix to Applications.
 
 ```bash
 brew tap skerjie/stephfix https://github.com/skerjie/SteFix-releases
-brew install --cask stephfix
+brew install --cask skerjie/stephfix/stephfix
 ```
 
 StephFix updates itself: it checks for new versions and asks before installing them.
