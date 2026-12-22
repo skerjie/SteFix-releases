@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>StephFix</title>
+    <item>
+      <title>1.0.0</title>
+      <pubDate>Tue, 22 Dec 2026 10:45:27 GMT</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>First public release. Tap Option and the word, phrase or selection typed in the wrong keyboard layout is retyped in the right one.</p>]]></description>
+      <enclosure url="https://github.com/skerjie/SteFix-releases/releases/download/v1.0.0/StephFix-1.0.0.dmg" sparkle:edSignature="Exd1Vkkxm3ZXMmb7VHRrNCranU20sFUu20nTnsnBHDJLGk296Xut1JFM8jFhvyA8QAGzwDojYaPERB3MMb9WBA==" length="3864319" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
